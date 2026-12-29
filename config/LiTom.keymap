@@ -76,7 +76,7 @@
             #binding-cells = <2>;
             flavor = "balanced";
             tapping-term-ms = <180>;
-            quick-tap-ms = <300>;
+            quick-tap-ms = <200>;
         };
 
         lt_bl: lt_bl {
@@ -126,11 +126,25 @@
         open-square-bracket {
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <22 21>;
+            layers = <0>;
         };
 
         close-square-bracket {
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <23 22>;
+            layers = <0>;
+        };
+
+        open-curly-bracket {
+            bindings = <&kp LEFT_BRACE>;
+            key-positions = <22 21>;
+            layers = <1>;
+        };
+
+        close-curly-bracket {
+            bindings = <&kp RIGHT_BRACE>;
+            key-positions = <23 22>;
+            layers = <1>;
         };
     };
 
